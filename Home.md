@@ -1,7 +1,7 @@
 ## Welcome to the Online coding platform wiki! 
 Following are the links to some important documentations
 
-1. [Software Requirments Specification](https://github.com/Rko-8001/CS305/wiki/_new)
+1. [Software Requirments Specification](https://github.com/Rko-8001/CS305/wiki/SRS)
 2. [High-Level Design](https://github.com/Rko-8001/CS305/wiki/_new)
 3. [Low-Level Design](https://github.com/Rko-8001/CS305/wiki/_new)
 4. [Coding reports](https://github.com/Rko-8001/CS305/wiki/_new)
