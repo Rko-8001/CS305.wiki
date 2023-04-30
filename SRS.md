@@ -3,10 +3,22 @@
 ***
 
 ## 1. Introduction
+This document aims to provide an overview of the behavior of the "Website: Online coding platform." This Software Requirements Specification (SRS) outlines the operations, performance, and quality assurance requirements to be developed. It describes functional and non-functional requirements, design constraints, and assumptions. The requirements detailed in this document will serve as guidance for the development of the application.
 ## 1.1 Document convention
 ## 1.2 Purpose of the project
-## 1.3 Scope of the project
+Our college's coding club offers various contests and problem-solving sessions to educate students interested in competitive programming. At present, the club conducts contests on multiple platforms, such as Codeforces and Codechef, and uses Google Docs to provide problems for club members to solve. However, this conventional process of hosting and adding problems for users to solve is time-consuming and less efficient. It needs a direct means to track the users who have solved the problems.  
 
+With our coding platform, coordinators can host contests supporting multiple programming languages and add new problems to the problem sets. Users can access the problem sets and submit their solutions, while coordinators can easily track who has solved them.  
+
+This website will facilitate the following:
+* Our platform enables students to solve problems, leave comments on posted blogs, and contribute knowledgeable comments for others to read and react to.
+* Our platform allows admins to post problems and corresponding editorials and compose insightful blogs.
+* Our platform grants administrators the privilege and access to all other functionalities, including the ability to add blogs and editorials.
+* Our web-based application enables users to solve problems, view other users submitted solutions, and access the leaderboards.
+## 1.3 Scope of the project
+Our platform offers an efficient and straightforward means of communication for students and administrators to interact with one another. Users can solve problems and post blogs, while administrators can add editorials to corresponding problems and perform all other actions available to other users.  
+
+This will facilitate an easy way of communication between the different stakeholders reducing the major gap faced by the coding club of our college.
 ***
 
 ## 2. Overall Description of the Project
