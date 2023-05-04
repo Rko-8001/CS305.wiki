@@ -61,7 +61,6 @@ This will facilitate an easy way of communication between the different stakehol
 # 10. Tasks Workflow
 
 ***
-# 
-11. Work Breakdown Structure
+# 11. Work Breakdown Structure
 ![Work breakdown diagram (1)](https://user-images.githubusercontent.com/92815147/236199661-0b542a00-83ef-4878-816d-5bb9a9ea9b79.png)
 ***
