@@ -29,6 +29,7 @@ This will facilitate an easy way of communication between the different stakehol
 
 ***
 ## 3. Block Diagram
+![Block diagram (3)](https://user-images.githubusercontent.com/92815147/236403896-66f8543e-48db-4dde-a60b-39f504d5289e.png)
 
 ***
 ## 4. Software Stack
