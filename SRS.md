@@ -53,7 +53,7 @@ This will facilitate an easy way of communication between the different stakehol
 
 ***
 # 8. Data Flow Diagram
-![Data flow diagram](https://user-images.githubusercontent.com/92815147/236183605-e3cc70fd-489f-4d61-922c-39be0e0c1294.png)
+![Data flow diagram (1)](https://user-images.githubusercontent.com/92815147/236403587-9d2f57bd-461b-4c43-86fd-de98b7c31d5f.png)
 ***
 # 9. User Description
 
